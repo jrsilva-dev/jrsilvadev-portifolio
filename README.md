@@ -1,8 +1,8 @@
 # JR. Silva - Portfólio
 
-Portfólio pessoal (`jrsilvadev.com.br`), desenvolvido com foco em identidade visual *dark*, tipografia de alto contraste, animações fluidas e apresentação interativa de projetos.
+Portfólio pessoal (`Jr. Silva Dev`), desenvolvido com foco em identidade visual *dark*, tipografia de alto contraste, animações fluidas e apresentação interativa de projetos.
 
-🌐 **Deploy / Produção:** [https://www.jrsilvadev.com.br](https://www.jrsilvadev.com.br)  
+🌐 **Deploy / Produção:** [www.jrsilvadev.com.br](https://www.jrsilvadev.com.br)  
 💻 **GitHub:** [github.com/jrsilva-dev](https://github.com/jrsilva-dev)
 
 ---
@@ -53,7 +53,7 @@ Portfólio pessoal (`jrsilvadev.com.br`), desenvolvido com foco em identidade vi
 
 ## Estrutura de Arquivos
 
-```text
+```
 .
 ├── index.html
 ├── style.css
@@ -67,4 +67,11 @@ Portfólio pessoal (`jrsilvadev.com.br`), desenvolvido com foco em identidade vi
     ├── complexo-xp-server.png
     ├── meus-links.png
     ├── readme-hero-preview.png
-    └── icons/
+    └── icons/```
+````
+
+---
+
+## Licença & Direitos
+
+© 2026 JR. Silva Dev - Todos os direitos reservados.
