@@ -7,7 +7,7 @@ Portfólio pessoal (`Jr. Silva Dev`), desenvolvido com foco em identidade visual
 
 ---
 
-## Preview (Hero)
+## Preview
 
 ![Preview do Hero — JR. Silva Portfólio](./imagens/readme-hero-preview.png)
 
